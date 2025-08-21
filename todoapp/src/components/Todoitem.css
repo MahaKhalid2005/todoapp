@@ -1,0 +1,13 @@
+.hello{
+    font-weight: bold;
+}
+.cool{
+    float: right;
+    border: none;
+    font-weight: bold;
+    color: firebrick;
+    
+}
+.cool:hover{
+     background-color: rgb(91, 91, 139);
+}
